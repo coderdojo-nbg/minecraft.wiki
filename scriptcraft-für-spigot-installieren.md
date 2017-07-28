@@ -1,1 +1,1 @@
-# Modding mit ScriptCraft
+# ScriptCraft installieren
