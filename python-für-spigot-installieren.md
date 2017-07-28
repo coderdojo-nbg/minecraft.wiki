@@ -1,1 +1,1 @@
-# Scripting mit Python
+# Python installieren
