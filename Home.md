@@ -1,6 +1,7 @@
 # Installationsanleitungen
 
-* Spigot und Plugins
-* Python
+* [Spigot](https://github.com/coderdojo-nbg/minecraft/wiki/Spigot-installieren) installieren
+  * Plugin für Python
+  * Plugin für JavaScript (Mods)
 
 
