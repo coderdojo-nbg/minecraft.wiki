@@ -7,7 +7,7 @@
 Folgende Software wird benötigt:
 
 * **Java**: Es wird ein Java-Development-Kit benötigt (JDK) für Spigot benötigt.
-* **Spigot**: Die Minecraft-Server-Software, die lokal läuft. Python benötigt dies um mit der Minecraft-API arbeiten zu können
+* **Spigot**: Die Minecraft-Server-Software, die lokal läuft. 
 * **git**: wird als Hilfstool benötigt
 
 Damit alles ordentlich zusammenarbeitet, müssen die Versionen von
