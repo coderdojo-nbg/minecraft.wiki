@@ -14,7 +14,7 @@ Damit alles ordentlich zusammenarbeitet, müssen die Versionen von
 Minecraft und Spigot zusammenpassen. Die aktuellste Version von Spigot unterstützt normalerweise die aktuellste Version von Minecraft. 
 Wenn Plugins verwendet werden sollen (z.B. für JavaScript oder Python) muss eventuell eine ältere Version von Spigot installiert werden, da die Plugins nicht immer zeitnah aktualisiert werden. 
 
-Die Java-Version sollte halbwegs aktuell sein, da sowohl RaspberryJuice als auch Minecraft mit alten Versionen nicht korrekt arbeiten.
+Die Java-Version sollte aktuell sein, da Minecraft mit alten Versionen nicht funktioniert.
 
 ## Installation der benötigten Pakete
 
