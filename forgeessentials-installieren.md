@@ -1,4 +1,4 @@
-# ForgeEssentials für Minecraft Forge installieren
+# ForgeEssentials für Minecraft Forge
 
 ForgeEssentials ermöglicht Scripting mit JavaScript. 
 
