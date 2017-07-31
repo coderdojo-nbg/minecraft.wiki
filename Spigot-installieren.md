@@ -110,7 +110,7 @@ vim .bash_aliases
 In die Textdatei am Ende folgende Zeile einfügen (*ninja* durch
 Username ersetzen).
 
-> alias spigot='cd /home/ninja/MinecraftMods/Spigot && java -Xms512M -Xmx1024M -jar ./spigot-1.12.jar'
+> alias spigot='java -Xms512M -Xmx1024M -jar /home/coderdojo/MinecraftMods/Spigot/spigot-1.12.jar'
 
 Anschließend die Konfig neu laden mit:
 ```bash
