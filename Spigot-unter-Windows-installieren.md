@@ -1,0 +1,1 @@
+#Spigot unter Windows installieren
