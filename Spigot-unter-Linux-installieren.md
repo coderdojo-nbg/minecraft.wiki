@@ -16,15 +16,15 @@ Wenn Plugins verwendet werden sollen (z.B. für JavaScript oder Python) muss eve
 
 Die Java-Version sollte aktuell sein, da Minecraft mit alten Versionen nicht funktioniert.
 
+Für die Installation muss mit der Konsole (Terminal) gearbeitet werden. Unter Ubuntu kann diese mit der Tastenkombination "Strg-Alt-T" geöffnet werden.
+
 ## Installation der benötigten Pakete
 
-Unter Ubuntu oder anderen Debian-basierten Distributionen folgende Befehle auf der Konsole eingeben.
+Unter Ubuntu oder anderen Debian-basierten Distributionen folgende Befehle auf der Konsole eingeben. Dabei wird man dem Passwort gefragt.
 
 ```bash
-sudo apt-add-repository ppa:webupd8team/java
-sudo apt-get update
-sudo apt-get install oracle-java8-installer
 sudo apt-get install git
+sudo apt-get install openjdk-8-jdk
 ```
 
 ## Verzeichnis anlegen
@@ -33,40 +33,35 @@ Spigot wird nicht systemweit installiert, daher ist es sinnvoll eine
 eigenes Verzeichnis anzulegen:
 
 ```bash
-mkdir MinecraftMods
-cd MinecraftMods
 mkdir Spigot
 cd Spigot
 ```
 
 ## Spigot installieren und konfigurieren
 
-Die Option `--rev` gibt an welche Version von Spigot installiert
-werden soll. Ohne diese Option wird automatische die aktuellste
-("latest") Version installiert.
+Auf der Konsole folgende Befehle ausführen:
 
 ```bash
 git config --global --unset core.autocrlf
 wget https://hub.spigotmc.org/jenkins/job/BuildTools/lastSuccessfulBuild/artifact/target/BuildTools.jar
-java -jar BuildTools.jar --rev 1.12
+java -jar BuildTools.jar
 ```
 Dieser Prozess dauert eine Weile.
 
 Wenn die Installation erfolgreich war, muss der Server konfiguriert
-werden.
+werden. In unserem Verzeichnis liegt nun eine Datei mit Namen "spigot-XXXXX.jar" wobei "XXXX" die Version angibt, z.B. "spigot-1.12.jar". Diese Datei muss nun ausgeführt werden. Der folgende Befehl muss also mit der entsprechenden Version ausgeführt werden.
 
 ```bash
-#Starten des Servers, beachte die Version von Spigot!
-java -Xms512M -Xmx1024M -jar ./spigot-1.12.jar
+java -jar ./spigot-1.12.jar
 ```
 
 Der Server startet jetzt nicht, sondern gibt eine Fehlermeldung aus, weil
-die EULA-Lizenz noch nicht akzeptiert wurde. Es wurde eine Datei
+die EULA-Lizenz noch nicht akzeptiert wurde. Es wurde in unserem Verzeichnis eine Datei
 "eula.txt" erstellt. In dieser muss **eula=false** zu **eula=true**
 geändert werden. Dafür die Datei in einem Texteditor, z.B. `vim` oder `gedit`
 öffnen und die entsprechende Textzeile ändern.
 
-Nun den Server neu starten, nun sollte es funktionieren. Den Server durch Eingabe von `stop` beenden.
+Den Server neu starten (Befehl wie oben), nun sollte es funktionieren. Den Server kann man durch Eingabe von `stop` beenden.
 
 In der Datei "server.properties" kann jetzt die Serverkonfig angepasst
 werden. Folgende Eigenschaften sind möglicherweise interessant.
@@ -90,33 +85,3 @@ werden. Zum Beispiel kann die Schwierigkeit durch Eingabe von
 
 Für weitere Informationen siehe das [Spigot-Wiki](https://www.spigotmc.org/wiki/spigot/). 
 
-# Server starten und Befehlalias
-
-Um den Server starten, muss man in das Verzeichnis wechseln, indem es
-installiert wurde. Wenn einen lokalen Befehl `spigot` möchte, um den
-Server schneller zu starten, kann man sich einen Alias
-anlegen. 
-
-Angenommen das Verzeichnis mit dem Server ist *MinecraftMods/Spigot/*
-und die aktuelle Version ist Spigot 1.12.
-
-In einer Kommandozeile im Homeverzeichnis folgende Befehle ausführen.
-
-```bash
-vim .bash_aliases
-# alternativ einen anderen Texteditor benutzen
-```
-
-In die Textdatei am Ende folgende Zeile einfügen (*ninja* durch
-Username ersetzen).
-
-> alias spigot='java -Xms512M -Xmx1024M -jar /home/coderdojo/MinecraftMods/Spigot/spigot-1.12.jar'
-
-Anschließend die Konfig neu laden mit:
-```bash
-source .bash_aliases
-```
-
-Anschließend kann der Server immer mit `spigot` aufgerufen
-werden. Wenn eine neue Version von Spigot installiert wird, muss die
-Alias-Datei entsprechend angepasst werden.
